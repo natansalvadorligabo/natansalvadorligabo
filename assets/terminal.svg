@@ -26,7 +26,7 @@
   <g transform="translate(0 136)"><g class="line" style="animation-delay:2.09s"><text x="48" fill="#8b949e">⎿</text><text x="68" fill="#8b949e">2 public projects pushed in the last 30 days</text></g></g>
   
   <g transform="translate(0 184)"><g class="line" style="animation-delay:2.33s"><text x="28" fill="#d97757">●</text><text x="48" fill="#e6edf3">Most recent pushes</text></g></g>
-  <g transform="translate(0 208)"><g class="line" style="animation-delay:2.45s"><text x="48" fill="#8b949e">⎿</text><text x="50" fill="#3178c6">●</text><text x="72" fill="#e6edf3" font-weight="600">next-token</text><text x="300" fill="#8b949e">TypeScript</text><text x="420" fill="#3fb950">6d ago</text></g></g>
+  <g transform="translate(0 208)"><g class="line" style="animation-delay:2.45s"><text x="48" fill="#8b949e">⎿</text><text x="50" fill="#3178c6">●</text><text x="72" fill="#e6edf3" font-weight="600">next-token</text><text x="300" fill="#8b949e">TypeScript</text><text x="420" fill="#3fb950">7d ago</text></g></g>
   <g transform="translate(0 232)"><g class="line" style="animation-delay:2.57s"><text x="72" fill="#8b949e">Watch a real language model generate text token by token, and see where its attention goes as the con…</text></g></g>
   <g transform="translate(0 256)"><g class="line" style="animation-delay:2.69s"><text x="48" fill="#8b949e">⎿</text><text x="50" fill="#3178c6">●</text><text x="72" fill="#e6edf3" font-weight="600">claude-usage-meter</text><text x="300" fill="#8b949e">TypeScript</text><text x="420" fill="#3fb950">3w ago</text></g></g>
   <g transform="translate(0 280)"><g class="line" style="animation-delay:2.81s"><text x="72" fill="#8b949e">Claude Code footer meter for context, session and weekly usage with a daily budget</text></g></g>
